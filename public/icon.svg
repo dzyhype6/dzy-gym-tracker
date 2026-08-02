@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="dzy gym tracker">
+  <rect width="512" height="512" rx="112" fill="#0d0f13" />
+  <g
+    fill="none"
+    stroke="#4c8dff"
+    stroke-width="30"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M154 168v176M112 208v96M358 168v176M400 208v96M154 256h204" />
+  </g>
+</svg>

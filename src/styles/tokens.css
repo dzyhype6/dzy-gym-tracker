@@ -1,0 +1,124 @@
+/*
+ * Design tokens. Dark is the default because the app is used in a gym, often on
+ * a phone, and a dark surface is easier on the eyes under harsh lighting.
+ * `[data-theme]` on <html> lets the user override the OS preference.
+ */
+
+:root {
+  /* Neutral ramp */
+  --bg: #0d0f13;
+  --surface: #161a21;
+  --surface-2: #1d222b;
+  --surface-3: #262c37;
+  --border: #2c333f;
+  --border-strong: #3a4351;
+
+  --text: #eef1f6;
+  --text-muted: #a3adbd;
+  --text-subtle: #6f7a8b;
+
+  /* Brand + semantic */
+  --accent: #4c8dff;
+  --accent-hover: #6ba0ff;
+  --accent-contrast: #05121f;
+  --accent-soft: rgba(76, 141, 255, 0.14);
+
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --pr: #c084fc;
+  --pr-soft: rgba(192, 132, 252, 0.16);
+
+  /*
+   * Chart tokens. Every chart in this app plots a single measure (volume,
+   * weight, bodyweight over time), so magnitude — not identity — is the job:
+   * one hue throughout, with categories carried by direct labels. There is
+   * deliberately no categorical series ramp; adding one would need to clear
+   * the CVD separation checks first.
+   */
+  --chart-ink: #4c8dff;
+  --chart-fill: rgba(76, 141, 255, 0.18);
+  --chart-fill-strong: rgba(76, 141, 255, 0.32);
+  --chart-grid: #262c37;
+  --chart-axis: #6f7a8b;
+  --chart-surface: #161a21;
+
+  /* Spacing — 4px base */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+
+  /* Radii */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 20px;
+  --r-full: 999px;
+
+  /* Type */
+  --font: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Inter, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-base: 0.9375rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.45);
+
+  --nav-height: 4.25rem;
+  --content-max: 56rem;
+  --transition: 140ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:root[data-theme='light'] {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f1f3f7;
+  --surface-3: #e5e9f0;
+  --border: #dfe3ea;
+  --border-strong: #c6cdd8;
+
+  --text: #131720;
+  --text-muted: #5a6373;
+  --text-subtle: #858e9e;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+
+  --success: #059669;
+  --success-soft: rgba(5, 150, 105, 0.12);
+  --warning: #b45309;
+  --warning-soft: rgba(180, 83, 9, 0.12);
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.1);
+  --pr: #7c3aed;
+  --pr-soft: rgba(124, 58, 237, 0.12);
+
+  --chart-ink: #2563eb;
+  --chart-fill: rgba(37, 99, 235, 0.14);
+  --chart-fill-strong: rgba(37, 99, 235, 0.26);
+  --chart-grid: #e5e9f0;
+  --chart-axis: #858e9e;
+  --chart-surface: #ffffff;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 4px 16px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 12px 40px rgba(16, 24, 40, 0.12);
+}
